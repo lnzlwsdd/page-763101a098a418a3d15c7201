@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "5cae24d564864c2dd5fb7cd2",
+  "owner": "lnzlwsdd",
+  "repo": "page-763101a098a418a3d15c7201",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "763101a098a418a3d15c7201",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "02773a23956cd40e2a20a92e1a916f1483087e37500d810e629e5264ea8d7d3f",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云以纵向步骤说明机场订阅、套餐对照与客户端下载，帮助用户完成 VPN 梯子网络加速配置，并按场景稳定使用。",
+          "AI_DESCRIPTION": "大哥云以纵向步骤说明机场订阅、套餐对照与客户端下载，帮助用户完成 VPN 梯子网络加速配置，并按场景稳定使用。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}body{font-family:PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif;background:#F4F1EA;color:#1A2E26;line-height:1.75;overflow-x:hidden}a{color:#1F4D3A}.wrap{max-width:920px;margin:0 auto;padding:0 18px}header{background:#1F4D3A;color:#F4F1EA;padding:16px 0}header .name{font-weight:700;font-size:1.05rem;letter-spacing:.08em}nav{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}nav a{color:#E4EFE8;text-decoration:none;font-size:14px}main{display:block}.hero{padding:34px 0 10px}h1{font-size:1.72rem;line-height:1.35;color:#1F4D3A;margin-bottom:12px}p{margin-bottom:12px}.lead{font-size:1.04rem;color:#3F534B}h2{font-size:1.32rem;color:#1F4D3A;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid #C9D8CC}h3{font-size:1.06rem;color:#245C45;margin-bottom:4px}section{padding:26px 0}.muted{color:#4A5C54;font-size:15px}.step-list{margin-top:8px}.step{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px;background:#FFFcf7;border:1px solid #D2DDD4;border-radius:12px;padding:14px}.num{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#1F4D3A;color:#F4F1EA;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}.step .body{min-width:0}.scene{margin-bottom:12px;padding:14px 16px;background:#E7EFE8;border-left:5px solid #2A6B4F;border-radius:0 10px 10px 0}.plans-band{background:#1F4D3A;color:#F4F1EA;padding:32px 0;margin:6px 0 0}.plans-band h2{color:#F7F4EE;border-bottom-color:#3D7A5C}.plans-band .muted,.plans-band p{color:#D5E6DC}.hint{font-size:14px;margin-top:8px}a.jump{display:inline-block;margin:4px 8px 0 0;padding:8px 14px;background:#2A6B4F;color:#fff;text-decoration:none;border-radius:8px;font-size:14px}details{background:#FFFcf7;border:1px solid #D2DDD4;border-radius:10px;padding:10px 14px;margin-bottom:10px}summary{cursor:pointer;font-weight:650;color:#1F4D3A}details p{margin:8px 0 4px;color:#3A4E46;font-size:15px}footer{background:#143328;color:#C5D5C8;padding:22px 0;font-size:13px}footer a{color:#D5E6DC}@media(max-width:480px){h1{font-size:1.46rem}h2{font-size:1.2rem}.step{padding:12px}}</style><header><div class=\"wrap\"><div class=\"name\">大哥云</div><nav><a href=\"#about\">简介</a><a href=\"#steps\">使用步骤</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐对照</a><a href=\"#clients\">客户端</a><a href=\"#faq\">常见问题</a></nav></div></header><main><div class=\"wrap\"><section class=\"hero\"><h1>大哥云：按步骤完成机场订阅与客户端配置</h1><p class=\"lead\">把大哥云机场的选择、VPN 梯子连接和客户端下载拆成一条纵向路径。先对照套餐，再导入订阅，避免在价格、流量和软件之间来回跳转。</p><p><a class=\"jump\" href=\"#plans\">直接看套餐对照</a><a class=\"jump\" href=\"#clients\">前往客户端说明</a></p></section><section id=\"about\"><h2>品牌简介</h2><p>大哥云面向需要跨境访问、办公协作和日常加速的个人与小团队，核心交付是机场订阅：选定方案后，把节点配置同步到常用客户端，即可按场景连接。无论你习惯叫它大哥云机场还是大哥云 VPN，流程都相同——比较额度与设备规模，完成订阅，再在本机完成导入。</p><p class=\"muted\">本页是阅读型说明，不堆参数表。套餐中的价格、流量与设备数量只出现在对照区，正文不重复抄写，以免和实际展示不一致。客户端安装包与导入方式以客户端区提供的入口为准。</p></section><section id=\"steps\"><h2>操作说明：五步走通</h2><p class=\"muted\">纵向步骤适合第一次使用机场订阅的人。每一步只做一件事，做完再往下。</p><div class=\"step-list\"><div class=\"step\"><div class=\"num\">1</div><div class=\"body\"><h3>确认自己的使用强度</h3><p>先估算同时在线的设备数、是否需要更稳定的游戏或会议线路、以及一个月大概会消耗多少流量。需求写清楚后，对照区才有比较意义。</p></div></div><div class=\"step\"><div class=\"num\">2</div><div class=\"body\"><h3>打开套餐对照并选定方案</h3><p>大哥云把方案分成不同层级，差异主要在流量、并发设备、线路类型与支持方式。不要只看名称，把「我真正会用到的能力」勾出来，再决定月付或年付节奏。</p></div></div><div class=\"step\"><div class=\"num\">3</div><div class=\"body\"><h3>完成订阅，保存订阅链接</h3><p>付款成功后，系统会给出用于客户端导入的订阅地址。把它当作密钥保管：不要发到公开群，也不要截图长期留在相册首页。</p></div></div><div class=\"step\"><div class=\"num\">4</div><div class=\"body\"><h3>下载对应平台客户端并导入</h3><p>在客户端区选择系统匹配的软件，安装后粘贴订阅链接、更新节点列表。第一次连接建议选延迟较低、用途标注清晰的线路，确认浏览器与系统代理都已生效。</p></div></div><div class=\"step\"><div class=\"num\">5</div><div class=\"body\"><h3>按场景切换，而不是一直挂着同一条</h3><p>查阅资料、开会、观看内容和玩游戏对线路的要求不同。把常用节点分成「日常」「会议」「娱乐」三组，比反复寻找新节点更省时间。</p></div></div></div></section><section id=\"scenes\"><h2>使用场景</h2><div class=\"scene\"><h3>远程办公与资料库访问</h3><p>需要打开海外文档、代码托管或会议系统时，用大哥云 VPN 保持一条稳定出口，减少页面长时间转圈。会议前先测一次连通，比开会中途切换更稳妥。</p></div><div class=\"scene\"><h3>出差与公共网络</h3><p>酒店和咖啡馆的网络策略不稳定。提前在手机与笔记本导入同一订阅，落地后只需要打开客户端，不必重新寻找可用的加速器。</p></div><div class=\"scene\"><h3>流媒体与内容平台</h3><p>不同套餐对流媒体解锁的覆盖范围不同。若这是你的主要用途，请在对照区查看对应能力描述，而不是假设所有方案效果相同。</p></div><div class=\"scene\"><h3>开发、测试与多区域访问</h3><p>需要验证站点在不同出口下的表现时，机场订阅比反复改系统代理更方便。用完及时断开，避免后台流量在无意识中被耗尽。</p></div><div class=\"scene\"><h3>小团队共用策略</h3><p>若多人共享同一套网络加速规则，应选择设备额度更宽松的方案，并约定谁负责续费与节点更新，避免临时掉线时找不到订阅管理者。</p></div></section></div><section class=\"plans-band\" id=\"plans\"><div class=\"wrap\"><h2>套餐对照（本页重点）</h2><p>以下为大哥云当前方案的并排对照。阅读时建议按「流量是否够用 → 设备数是否覆盖 → 是否需要更好的线路与支持」的顺序判断，而不是先被名称吸引。</p><p class=\"muted\">价格与额度以本区展示为准，请勿依据口头传闻或过期截图下单。</p>{{PLANS_HTML}}<p class=\"hint\">选定后回到步骤 3，保存订阅并进入客户端导入。若仍犹豫，优先满足设备并发，再考虑把流量留有余量。</p></div></section><div class=\"wrap\"><section id=\"clients\"><h2>客户端下载与导入</h2><p>机场订阅只有进入客户端后才会变成可点击的节点列表。请按自己的系统选择软件，安装完成后粘贴订阅地址并更新。本页不额外罗列第三方下载站，避免链到被篡改的安装包。</p>{{CLIENTS_HTML}}<p class=\"muted\">导入成功的标志是节点列表出现可连接项，且系统代理或虚拟网卡处于开启状态。若列表空白，优先检查订阅是否过期、是否完整复制。</p></section><section id=\"faq\"><h2>常见问题</h2><details><summary>大哥云是机场还是 VPN？两者有什么关系？</summary><p>大哥云提供的是机场订阅：一份可导入客户端的配置。VPN 或梯子是你在设备上跑的客户端形态。对使用者而言，先买订阅，再在客户端里连接，两者是一套流程的前后两段，而不是互相替代的两个产品。</p></details><details><summary>第一次用应该从哪一步开始？</summary><p>先看套餐对照，确认流量和设备数量能覆盖日常，再完成订阅。随后到客户端区安装软件、导入链接。不要先下载一堆客户端却没有订阅，否则节点列表会是空的。</p></details><details><summary>如何判断该选哪一档方案？</summary><p>把最近两周的真实用法写下来：几台设备、是否开会或游戏、是否长时间挂机。对照区里把这三项对上即可。正文不会复述各档数字，避免和展示区不一致；以你看到的对照表为准。</p></details><details><summary>客户端导入后连不上怎么办？</summary><p>依次检查：订阅是否完整粘贴、是否已点击更新、系统时间是否准确、本机防火墙是否拦截虚拟网卡。换一条用途相近的节点再试。若多条都失败，再考虑订阅状态或本地网络限制，而不是反复重装。</p></details><details><summary>流量或设备额度不够时该怎么处理？</summary><p>先看是否有应用在后台持续占用代理。确认不是误挂后再考虑升级到对照区中额度更高的方案，或把不常用设备退出登录。临时把所有流量打满并不是故障，而是该重新评估使用强度。</p></details><details><summary>可以在多台电脑和手机上同时用吗？</summary><p>可以，但同时在线数量受所选方案限制。建议把「长期在线」的设备算进额度，临时设备用完即断开。团队共用时指定一人管理订阅，避免各改各的客户端设置。</p></details><details><summary>本页提到官网下载，安装包从哪里获取才稳妥？</summary><p>只使用本页客户端区给出的入口。不要在搜索结果里随意打开名称相近的下载站，也不要接受陌生人转发的压缩包。订阅链接同样只应出现在你自己的账户或加密笔记里。</p></details></section></div></main><footer><div class=\"wrap\"><p>大哥云官方网站 · 机场订阅、VPN 梯子网络加速与客户端说明</p><p><a href=\"#about\">简介</a> · <a href=\"#plans\">套餐对照</a> · <a href=\"#clients\">客户端</a> · <a href=\"#faq\">问答</a></p></div></footer>",
+          "hash": "77de5bda53c03368b48e84d80a6e9a1648268032a1213283617ecbfd28e57a95",
+          "seo": {
+            "title": "大哥云官网：机场订阅、VPN 梯子加速与客户端下载",
+            "keywords": "大哥云,大哥云机场,大哥云VPN,大哥云官网,机场订阅,梯子网络加速,加速器,客户端下载",
+            "description": "大哥云以纵向步骤说明机场订阅、套餐对照与客户端下载，帮助用户完成 VPN 梯子网络加速配置，并按场景稳定使用。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jsozxvf.cn",
+    "host": "m.jsozxvf.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "b527631154435b94e23099281a3dcbccf332053de927cb85cb69d39ecda0e6f2",
+    "sitemap.xml": "37e98975f955c1446bf1dfe7eb882d30072002f8f52b5c4ef8eb11cc4d52eae1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9ad5fc51ed44d605d35de6f81159d214e1e0465a6af6bf08bcfeb2bbfdbc73ec",
+    "robots.txt": "436d819ae4395e9df03e0150b575919f5623f44ff662758d200cd9c8077109a0",
+    "07dc7ea208f55662ed810d48817ba456.txt": "12d9b55dc73f3921df1e7ef9880f58290c10a7b4a71ec187af9c891914090845"
+  },
+  "revision": "308fb736188cbc6d83cdc05a0da1150813489f1c085720000be9747f21d08480"
+}
